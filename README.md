@@ -1,6 +1,6 @@
-# JSON - Visualizer
+# JSON Visualizer
 
-Lightweight Violentmonkey userscript that makes JSON files easy to read by rendering them as a clean, syntax-free hierarchical tree with datatype color coding, accordions, and an `Inline` / `Stacked` layout toggle.
+Lightweight userscript that makes JSON files easy to read by rendering them as a clean, syntax-free hierarchical tree with datatype color coding, accordions, and an `Inline` / `Stacked` layout toggle.
 
 ## Features & Performance
 
@@ -10,6 +10,6 @@ Lightweight Violentmonkey userscript that makes JSON files easy to read by rende
 
 ## Installation
 
-1. Install a userscript manager such as Violentmonkey.
+1. Install a userscript manager (such as Violentmonkey, Tampermonkey, or Greasemonkey).
 2. Open the raw script URL: `https://raw.githubusercontent.com/joel-edegran/json-visualizer/main/json-visualizer.user.js`
 3. Confirm installation in your userscript manager and enable the script.
